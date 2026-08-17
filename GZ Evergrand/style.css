@@ -1,0 +1,32 @@
+body {
+    font-family: sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto; /* 居中 */
+    padding: 20px;
+}
+h1 {
+    color: #c0392b; /* 恒大红 */
+    text-align: center;
+}
+.tab-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+.tab-btn.active {
+    background: #c0392b;
+    color: white;
+    border-color: #c0392b;
+}
+.tab-content {
+    display: none; /* 默认全部隐藏 */
+    padding: 20px;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+.tab-content.active {
+    display: block; /* 只显示激活的板块 */
+}
